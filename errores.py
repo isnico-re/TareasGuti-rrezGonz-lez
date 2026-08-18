@@ -1,3 +1,2 @@
-def saludar( ):
-    x=1
-    print( "Hola" )
+def saludar():
+    print("Hola")
